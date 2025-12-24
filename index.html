@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CompTIA A+ Core 1 Practice Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>CompTIA A+ Core 1 Practice</h1>
+        <p>Session: 20 Random Questions</p>
+    </div>
+
+    <div class="progress-bar">
+        <div id="progressFill" class="progress-fill"></div>
+    </div>
+    
+    <div id="quizApp">
+        <div class="card">
+            <div class="card-header">
+                <span id="qNumber">Question 1/20</span>
+                <span id="currentScore" class="score-pill">Score: 0</span>
+            </div>
+            
+            <div id="questionText" class="question">Loading...</div>
+            
+            <div id="options" class="options-grid"></div>
+
+            <div id="feedbackBox" class="feedback">
+                <div id="resultText"></div>
+                <div id="explanationText" class="explanation"></div>
+            </div>
+
+            <div class="controls">
+                <span></span>
+                <button id="nextBtn" class="btn-next" onclick="handleNext()">Next Question &rarr;</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
