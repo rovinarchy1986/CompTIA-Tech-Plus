@@ -628,6 +628,76 @@ const database = [
         "options": ["Replace the entire device under warranty", "Enable airplane mode to reduce battery usage", "Check battery health statistics and replace the battery if degraded", "Disable background sync for all apps", "Perform a factory reset"],
         "correct": "Check battery health statistics and replace the battery if degraded",
         "exp": "Battery degradation is common after 12–24 months. A battery health check aligns with mobile hardware troubleshooting before software resets."
+    },
+    {
+        "id": 91,
+        "q": "A technician is troubleshooting a workstation that cannot reach any websites by name but can ping 8.8.8.8. Which service is likely failing?",
+        "options": ["DHCP", "DNS", "FTP", "SNMP", "SSH"],
+        "correct": "DNS",
+        "exp": "DNS (Domain Name System) is responsible for resolving hostnames to IP addresses. If you can ping an IP but not a name, DNS is the issue."
+    },
+    {
+        "id": 92,
+        "q": "A user reports they can access local file shares but cannot access the internet. A technician runs ipconfig and sees a Gateway of 0.0.0.0. What is the most likely cause?",
+        "options": ["Faulty DNS server", "Duplicate IP address", "Incorrect Default Gateway configuration", "Disabled NIC", "Expired DHCP lease"],
+        "correct": "Incorrect Default Gateway configuration",
+        "exp": "The Default Gateway is the path out of the local network. If it is missing or incorrect, internet traffic cannot be routed externally."
+    },
+    {
+        "id": 93,
+        "q": "Which of the following is a 'Bare Metal' hypervisor that runs directly on the hardware?",
+        "options": ["Type 1 Hypervisor", "Type 2 Hypervisor", "VirtualBox", "VMware Workstation", "Windows Sandbox"],
+        "correct": "Type 1 Hypervisor",
+        "exp": "Type 1 hypervisors run directly on the system hardware without an underlying operating system, offering better performance for servers."
+    },
+    {
+        "id": 94,
+        "q": "A technician wants to isolate a virtual machine so that it can only communicate with other virtual machines on the same host. Which networking mode should be used?",
+        "options": ["Bridged", "NAT", "Internal/Private", "Public", "Community"],
+        "correct": "Internal/Private",
+        "exp": "Internal or Private networking isolates VMs from both the host system and the physical network, allowing only VM-to-VM communication."
+    },
+    {
+        "id": 95,
+        "q": "A technician is using a tone generator and probe. Which task are they likely performing?",
+        "options": ["Testing for packet loss", "Identifying a specific cable in a crowded punch-down block", "Measuring cable length", "Configuring a VLAN", "Checking for EMI interference"],
+        "correct": "Identifying a specific cable in a crowded punch-down block",
+        "exp": "A tone generator and probe (toner probe) is used to trace cables and locate where a specific wire terminates."
+    },
+    {
+        "id": 96,
+        "q": "Which technology allows a single physical CPU to appear as two logical processors to the operating system?",
+        "options": ["Overclocking", "Virtualization Support (VT-x)", "Hyper-threading", "Dual-channeling", "Integrated GPU"],
+        "correct": "Hyper-threading",
+        "exp": "Intel's Hyper-threading (or AMD's SMT) allows a single core to handle two threads simultaneously, appearing as two logical cores."
+    },
+    {
+        "id": 97,
+        "q": "A cloud computing model where a customer handles the OS and software while the provider handles the hardware and power is known as:",
+        "options": ["SaaS", "PaaS", "IaaS", "DaaS", "Public Cloud"],
+        "correct": "IaaS",
+        "exp": "Infrastructure as a Service (IaaS) provides the fundamental compute, storage, and networking resources; the user manages the OS and apps."
+    },
+    {
+        "id": 98,
+        "q": "A technician sees an IP address of 169.254.10.55 on a computer. What does this indicate?",
+        "options": ["The computer is on a private Class B network", "The computer cannot reach the DHCP server", "The DNS server is down", "The network cable is unplugged", "The computer is using a static IP"],
+        "correct": "The computer cannot reach the DHCP server",
+        "exp": "An address starting with 169.254.x.x is an APIPA address, assigned by Windows when a DHCP server is unreachable."
+    },
+    {
+        "id": 99,
+        "q": "Which tool is used to test the physical pins of a NIC to ensure it can send and receive signals?",
+        "options": ["Multimeter", "Loopback plug", "Crimper", "Cable tester", "Punchdown tool"],
+        "correct": "Loopback plug",
+        "exp": "A loopback plug redirects the output signal back into the input to test the functionality of a network port."
+    },
+    {
+        "id": 100,
+        "q": "What is the primary requirement for a 'Heavy' Virtualization workstation?",
+        "options": ["High-end GPU", "Maximum RAM and CPU cores", "Mechanical HDD for storage", "Liquid cooling", "Multiple monitors"],
+        "correct": "Maximum RAM and CPU cores",
+        "exp": "Virtualization is extremely resource-intensive for the CPU and Memory, as each VM requires its own allocated share of both."
     }
 ];
 
